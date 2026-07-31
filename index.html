@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>دامنه برای فروش</title>
+    <meta name="description" content="دامنه‌های ارزشمند برای فروش">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Vazirmatn", sans-serif;
+            background:
+                radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.12), transparent 30%),
+                radial-gradient(circle at 90% 90%, rgba(168, 85, 247, 0.10), transparent 30%),
+                #f8fafc;
+            color: #172033;
+            min-height: 100vh;
+        }
+
+        .wrapper {
+            width: min(1050px, 92%);
+            margin: auto;
+            padding: 70px 0 40px;
+        }
+
+        /* Header */
+        .hero {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 7px 15px;
+            border-radius: 30px;
+            background: #eef2ff;
+            color: #4f46e5;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(34px, 6vw, 58px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #4f46e5, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #64748b;
+            font-size: 17px;
+            line-height: 2;
+        }
+
+        /* Contact */
+        .contact-box {
+            max-width: 650px;
+            margin: 0 auto 55px;
+            padding: 25px 30px;
+            border-radius: 20px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 15px 45px rgba(15, 23, 42, 0.07);
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: #64748b;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .phone {
+            display: inline-block;
+            direction: ltr;
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            color: #4f46e5;
+            letter-spacing: 1px;
+            transition: 0.2s;
+        }
+
+        .phone:hover {
+            color: #7c3aed;
+            transform: translateY(-2px);
+        }
+
+        .contact-note {
+            margin-top: 10px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        /* Domains */
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .section-title h2 {
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .section-title p {
+            color: #94a3b8;
+            margin-top: 7px;
+            font-size: 14px;
+        }
+
+        .domains {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .domain {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: all 0.25s ease;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+
+        .domain:hover {
+            transform: translateY(-5px);
+            border-color: #c7d2fe;
+            box-shadow: 0 18px 40px rgba(79, 70, 229, 0.10);
+        }
+
+        .domain-name {
+            direction: ltr;
+            display: block;
+            font-size: 19px;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 16px;
+        }
+
+        .domain-btn {
+            display: inline-block;
+            padding: 8px 17px;
+            border-radius: 9px;
+            background: #f1f5f9;
+            color: #475569;
+            font-size: 12px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .domain:hover .domain-btn {
+            background: #eef2ff;
+            color: #4f46e5;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 65px;
+            padding-top: 25px;
+            border-top: 1px solid #e2e8f0;
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        /* Mobile */
+        @media (max-width: 750px) {
+            .wrapper {
+                padding-top: 45px;
+            }
+
+            .domains {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                margin-bottom: 35px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .contact-box {
+                padding: 23px 18px;
+            }
+
+            .phone {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="wrapper">
+
+        <section class="hero">
+            <div class="badge">DOMAIN FOR SALE</div>
+
+            <h1>
+                این دامنه <span>برای فروش</span> است
+            </h1>
+
+            <p>
+                این دامنه برای فروش است.
+                جهت خرید، لطفاً با شماره زیر فقط تماس بگیرید
+                و یا پیامک ارسال کنید.
+            </p>
+        </section>
+
+
+        <section class="contact-box">
+
+            <p>جهت خرید دامنه و دریافت اطلاعات بیشتر</p>
+
+            <a class="phone" href="tel:09011290114">
+                0901 129 0114
+            </a>
+
+            <div class="contact-note">
+                تماس یا پیامک
+            </div>
+
+        </section>
+
+
+        <section>
+
+            <div class="section-title">
+                <h2>دامنه‌های موجود برای فروش</h2>
+                <p>برای خرید، با شماره بالا تماس بگیرید.</p>
+            </div>
+
+
+            <div class="domains">
+
+                <div class="domain">
+                    <span class="domain-name">3gooshe.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+                <div class="domain">
+                    <span class="domain-name">bamaei.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+                <div class="domain">
+                    <span class="domain-name">digilocker.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+                <div class="domain">
+                    <span class="domain-name">injabepoosh.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+                <div class="domain">
+                    <span class="domain-name">parvareshegol.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+                <div class="domain">
+                    <span class="domain-name">injabokhor.ir</span>
+                    <a class="domain-btn" href="tel:09011290114">
+                        تماس برای خرید
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            © 2026 — تمامی حقوق این صفحه محفوظ است.
+        </footer>
+
+    </main>
+
+</body>
+</html>
